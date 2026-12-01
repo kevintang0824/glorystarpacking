@@ -20,9 +20,9 @@ const env = {
   },
 };
 const valid = { name: "Migration test", email: "buyer@example.com", product: "mailer-boxes", quantity: "500", country: "China", sourcePage: "/fr/custom-mailer-boxes.html" };
-const post = (host, body, origin = `https://${host}`, media = "application/json") => worker.fetch(new Request(`https://${host}/api/quote`, {
+const post = (host, body, origin = `https://${host}`, media = "application/json", headers = {}) => worker.fetch(new Request(`https://${host}/api/quote`, {
   method: "POST",
-  headers: { "Content-Type": media, Origin: origin, "Sec-Fetch-Site": "same-origin" },
+  headers: { "Content-Type": media, Origin: origin, "Sec-Fetch-Site": "same-origin", ...headers },
   body: media === "application/json" ? JSON.stringify(body) : new URLSearchParams(body),
 }), env);
 try {
@@ -34,9 +34,12 @@ try {
   assert.equal((await post("glorystarpacking.com", valid, "https://evil.example")).status, 403);
   assert.equal(emails.length, 1);
   assert.equal((await post("glorystarpacking.pages.dev", valid)).status, 200);
-  const native = await post("glorystarpacking.com", valid, "https://glorystarpacking.com", "application/x-www-form-urlencoded");
+  const native = await post("glorystarpacking.com", valid, "https://glorystarpacking.com", "application/x-www-form-urlencoded", {
+    Referer: "https://glorystarpacking.com/fr/custom-mailer-boxes.html?utm_source=trade-show",
+  });
   assert.equal(native.status, 200);
   assert.match(await native.text(), /<html lang="fr"/);
+  assert.match(emails.at(-1).text, /^Form-page utm_source: trade-show$/m);
   assert.equal((await worker.fetch(new Request("https://glorystarpacking.com/api/health"), env)).status, 200);
   assert.equal((await worker.fetch(new Request("https://glorystarpacking.com/api/health"), { ...env, RESEND_API_KEY: undefined })).status, 503);
   const page = await worker.fetch(new Request("https://glorystarpacking.com/about.html?ref=keep"), env);

@@ -191,6 +191,25 @@ const nativeReturnPath = (quote) => {
   return quoteFormPaths.has(unprefixed) ? `${original}#quote` : "/#quote";
 };
 
+const readNativeFormCampaign = (request, origin, sourcePage) => {
+  if (nativeReturnPath({ sourcePage }) !== `${sourcePage}#quote`) return {};
+
+  let formPage;
+  try {
+    formPage = new URL(requestHeader(request, "referer"));
+  } catch {
+    return {};
+  }
+  if (formPage.origin !== (origin || CANONICAL_ORIGIN) || formPage.pathname !== sourcePage) return {};
+
+  const campaignFields = [];
+  for (const name of ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"]) {
+    const value = cleanHeader(formPage.searchParams.get(name), 160);
+    if (value) campaignFields.push(`Form-page ${name}: ${value}`);
+  }
+  return campaignFields.length ? { formPageCampaign: campaignFields } : {};
+};
+
 const nativeFallbackMarkup = (quote) => {
   const t = (text) => htmlEscape(nativeText(quote, text));
   if (!quote) return '<a href="/#quote">Return to the quote form</a><a class="secondary" href="mailto:kevin@GloryStarPack.com">Email Kevin</a><a class="secondary" href="https://wa.me/8619577608248">WhatsApp</a>';
@@ -285,6 +304,7 @@ module.exports = async function handler(request, response, environment = process
     return respond(response, nativeFormRequest, 200, { ok: true });
   }
 
+  const sourcePage = clean(body.sourcePage, 200);
   const quote = {
     name: cleanHeader(body.name, 120),
     email: clean(body.email, 180).toLowerCase(),
@@ -297,7 +317,7 @@ module.exports = async function handler(request, response, environment = process
     receivingType: clean(body.receivingType, 120),
     targetDate: clean(body.targetDate, 120),
     details: clean(body.details, 3000),
-    sourcePage: clean(body.sourcePage, 200),
+    sourcePage,
     landingPage: clean(body.landingPage, 500),
     referrer: clean(body.referrer, 500),
     discoveryChannel: clean(body.discoveryChannel, 80),
@@ -307,6 +327,7 @@ module.exports = async function handler(request, response, environment = process
     utmCampaign: clean(body.utmCampaign, 240),
     utmTerm: clean(body.utmTerm, 240),
     utmContent: clean(body.utmContent, 240),
+    ...(nativeFormRequest ? readNativeFormCampaign(request, origin, sourcePage) : {}),
   };
 
   if (
@@ -400,6 +421,7 @@ module.exports = async function handler(request, response, environment = process
       `UTM campaign: ${quote.utmCampaign || "Not provided"}`,
       `UTM term: ${quote.utmTerm || "Not provided"}`,
       `UTM content: ${quote.utmContent || "Not provided"}`,
+      ...(quote.formPageCampaign || []),
       "",
       "Project details:",
       quote.details || "Not provided",

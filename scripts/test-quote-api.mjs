@@ -129,6 +129,57 @@ try {
   assert.match(nativeForm.body, /Quote request received/);
   assert.match(nativeForm.body, /href="\/custom-wine-boxes\.html#quote"/);
   assert.equal(lastEmailOptions.headers["Idempotency-Key"], validIdempotencyKey);
+
+  const basicForm = new URLSearchParams({
+    name: "Test buyer",
+    email: "buyer@example.com",
+    product: "custom-wine-boxes",
+    quantity: "1000",
+    country: "United States",
+    sourcePage: "/fr/custom-wine-boxes.html",
+  }).toString();
+  const browserFormHeaders = {
+    "content-type": "application/x-www-form-urlencoded",
+    origin: "https://glorystarpacking.com",
+    "sec-fetch-site": "same-origin",
+  };
+  const campaignUrl = "https://glorystarpacking.com/fr/custom-wine-boxes.html?utm_source=newsletter&utm_medium=email&utm_campaign=gift-boxes&utm_content=sample%0Acallout&unrelated=do-not-copy";
+  const nativeCampaign = await invoke(basicForm, "POST", { ...browserFormHeaders, referer: campaignUrl });
+  assert.equal(nativeCampaign.statusCode, 200);
+  assert.ok(nativeCampaign.body.includes('href="/fr/custom-wine-boxes.html#quote"'));
+  assert.match(lastEmailRequest.text, /Source page: \/fr\/custom-wine-boxes\.html/);
+  assert.match(lastEmailRequest.text, /Landing page: Not provided/);
+  assert.match(lastEmailRequest.text, /Discovery channel: Not provided/);
+  assert.match(lastEmailRequest.text, /^Form-page utm_source: newsletter$/m);
+  assert.match(lastEmailRequest.text, /^Form-page utm_medium: email$/m);
+  assert.match(lastEmailRequest.text, /^Form-page utm_campaign: gift-boxes$/m);
+  assert.match(lastEmailRequest.text, /^Form-page utm_content: sample callout$/m);
+  assert.doesNotMatch(lastEmailRequest.text, /do-not-copy|Form-page utm_term:/);
+  const campaignKey = lastEmailOptions.headers["Idempotency-Key"];
+  await invoke(basicForm, "POST", { ...browserFormHeaders, referer: campaignUrl.replace("do-not-copy", "different") });
+  assert.equal(lastEmailOptions.headers["Idempotency-Key"], campaignKey);
+  for (const referer of [
+    "",
+    "malformed",
+    "https://glorystarpack.com/fr/custom-wine-boxes.html?utm_source=wrong-domain",
+    "https://glorystarpacking.com/fr/custom-mailer-boxes.html?utm_source=wrong-page",
+    "https://glorystarpacking.com/fr/custom-wine-boxes.html?product=wine-box",
+  ]) {
+    const fallback = await invoke(basicForm, "POST", { ...browserFormHeaders, referer });
+    assert.equal(fallback.statusCode, 200, referer);
+    assert.doesNotMatch(lastEmailRequest.text, /Form-page utm_/);
+    assert.match(lastEmailRequest.text, /Landing page: Not provided/);
+  }
+  const jsonWithCampaignPage = await invoke(validQuote, "POST", {
+    ...browserFormHeaders,
+    "content-type": "application/json",
+    referer: "https://glorystarpacking.com/custom-wine-boxes.html?utm_source=unrelated",
+  });
+  assert.equal(jsonWithCampaignPage.statusCode, 200);
+  assert.match(lastEmailRequest.text, /Discovery source: ChatGPT/);
+  assert.doesNotMatch(lastEmailRequest.text, /Form-page utm_/);
+  assert.equal(lastEmailOptions.headers["Idempotency-Key"], validIdempotencyKey);
+
   for (const language of ["fr", "es", "pt", "ru", "zh-CN"]) {
     for (const sourcePage of [`/${language}`, `/${language}/custom-wine-boxes.html`]) {
       const localized = await invoke(new URLSearchParams({ ...validQuote, sourcePage }).toString(), "POST", { "content-type": "application/x-www-form-urlencoded" });
