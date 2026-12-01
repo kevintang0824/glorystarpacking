@@ -14055,5 +14055,14 @@
   "Our custom paper-box production starts at 1,000 pieces per design. List the expected quantity for each size or artwork version so we can confirm what can share a production run. If you need samples first, include the sample count and the expected production quantity as separate figures.": "定制纸盒量产每款 1,000 件起。请按尺寸或图稿版本分别写明预计数量，便于确认哪些款式可合并生产。如需先打样，请分别填写样品数量和预计量产数量。",
   "Plan a fitted prototype": "规划贴合产品的样盒",
   "What quantity should you include in the quote?": "询价时应该填多少数量？",
-  "compare stock packaging for a pilot": "比较适合试销的现货包装"
+  "compare stock packaging for a pilot": "比较适合试销的现货包装",
+  "Can you reuse a packaging dieline for a reorder?": "补单时可以沿用原包装刀线吗？",
+  "For an unchanged reorder, ask the converting supplier to confirm the approved dieline against the current job. Identify what changed before deciding which approvals to repeat.": "如果是原样补单，请加工厂确认已批准的刀线适用于本次生产。先明确哪些条件发生了变化，再决定哪些项目需要重新确认。",
+  "Same construction and artwork. Give the supplier the previous order number, dieline revision, artwork revision and retained sample reference. Confirm the material, tooling and production setup for this order.": "盒型和印刷稿都没变。提供上次的订单号、刀线版本、印刷稿版本和留样编号，请工厂确认本批次的材料、模具和生产设置。",
+  "Artwork changes only. Ask the supplier to confirm the structural file. Then check the revised proof for copy, barcode, panel orientation and any moved finish layers.": "只改印刷稿。请工厂先确认结构文件仍可使用，再在新版校样上核对文案、条码、各面的朝向，以及位置发生变化的工艺图层。",
+  "Structure, stock thickness or supplier changes. Ask the converter to verify or reissue the drawing, move the artwork onto the confirmed revision and test a physical sample loaded with the actual product.": "盒型、纸板厚度或供应商有变化。请加工厂核对或重新出具刀线，把印刷稿放到确认后的版本上，再装入实物检验样盒。",
+  "For example, if a reorder keeps the outer dimensions but switches to thicker board, check whether the original insert still seats properly and whether the lid closes with the product inside. Use the": "例如，补单维持外尺寸但换用更厚的纸板时，要检查原内托能否装到位，以及放入产品后盒盖能否扣合。可用",
+  "to record what was checked.": "记录检验项目。",
+  "Updated December 2, 2026": "2026年12月2日更新",
+  "sample approval checklist for packaging reorders": "包装样品验收清单"
 }
