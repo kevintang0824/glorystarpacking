@@ -14064,5 +14064,11 @@
   "For example, if a reorder keeps the outer dimensions but switches to thicker board, check whether the original insert still seats properly and whether the lid closes with the product inside. Use the": "例如，补单维持外尺寸但换用更厚的纸板时，要检查原内托能否装到位，以及放入产品后盒盖能否扣合。可用",
   "to record what was checked.": "记录检验项目。",
   "Updated December 2, 2026": "2026年12月2日更新",
-  "sample approval checklist for packaging reorders": "包装样品验收清单"
+  "sample approval checklist for packaging reorders": "包装样品验收清单",
+  "Why two 260 GSM paperboards have different thicknesses": "为什么两种 260 克纸板的厚度不同",
+  "Both grades below have a nominal grammage of 260 g/m². Their mill specifications list different sheet thicknesses.": "下面两种纸板的标称克重均为 260 g/m²，但纸厂规格表给出的单张厚度不同。",
+  "Holmen Invercote G lists 330 µm (0.330 mm).": "Holmen Invercote G 标称厚度为 330 微米（0.330 毫米）。",
+  "MetsäBoard Classic FBB lists 475 µm (0.475 mm).": "MetsäBoard Classic FBB 标称厚度为 475 微米（0.475 毫米）。",
+  "For a board substitution, ask for the exact grade, its nominal thickness and tolerance, and a sample on the planned crease and cutting tooling. Check closure and product fit with the loaded carton before approving the new board.": "替换纸板时，请供应商确认具体牌号、标称厚度及公差，并用计划量产的压痕和模切工具制作样盒。装入实物检查盒盖能否扣合、产品是否贴合，再批准换料。",
+  "Updated December 14, 2026": "2026年12月14日更新"
 }

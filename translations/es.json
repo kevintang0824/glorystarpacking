@@ -13907,5 +13907,11 @@
   "For example, if a reorder keeps the outer dimensions but switches to thicker board, check whether the original insert still seats properly and whether the lid closes with the product inside. Use the": "Por ejemplo, si el pedido mantiene las dimensiones exteriores pero usa un cartón más grueso, comprueba que el inserto original encaje y que la tapa cierre con el producto dentro. Utiliza la",
   "to record what was checked.": "para documentar las comprobaciones.",
   "Updated December 2, 2026": "Actualizado el 2 de diciembre de 2026",
-  "sample approval checklist for packaging reorders": "lista de verificación para aprobar muestras de embalaje"
+  "sample approval checklist for packaging reorders": "lista de verificación para aprobar muestras de embalaje",
+  "Why two 260 GSM paperboards have different thicknesses": "Por qué dos cartones de 260 g/m² tienen espesores diferentes",
+  "Both grades below have a nominal grammage of 260 g/m². Their mill specifications list different sheet thicknesses.": "Los dos cartones del ejemplo tienen un gramaje nominal de 260 g/m². Las fichas de sus fabricantes indican distintos espesores de hoja.",
+  "Holmen Invercote G lists 330 µm (0.330 mm).": "Holmen Invercote G indica 330 µm (0,330 mm).",
+  "MetsäBoard Classic FBB lists 475 µm (0.475 mm).": "MetsäBoard Classic FBB indica 475 µm (0,475 mm).",
+  "For a board substitution, ask for the exact grade, its nominal thickness and tolerance, and a sample on the planned crease and cutting tooling. Check closure and product fit with the loaded carton before approving the new board.": "Para sustituir un cartón, pide la referencia exacta, el espesor nominal y su tolerancia, y una muestra con las herramientas de hendido y corte previstas. Comprueba el cierre y el ajuste con el producto dentro antes de aprobar el cartón nuevo.",
+  "Updated December 14, 2026": "Actualizado el 14 de diciembre de 2026"
 }
