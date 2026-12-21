@@ -13913,5 +13913,9 @@
   "Holmen Invercote G lists 330 µm (0.330 mm).": "Для Holmen Invercote G указано 330 мкм (0,330 мм).",
   "MetsäBoard Classic FBB lists 475 µm (0.475 mm).": "Для MetsäBoard Classic FBB указано 475 мкм (0,475 мм).",
   "For a board substitution, ask for the exact grade, its nominal thickness and tolerance, and a sample on the planned crease and cutting tooling. Check closure and product fit with the loaded carton before approving the new board.": "При замене картона запросите точную марку, номинальную толщину и допуск, а также образец, изготовленный с планируемой оснасткой для биговки и высечки. Перед утверждением проверьте, как изделие помещается в коробку и закрывается ли она с изделием внутри.",
-  "Updated December 14, 2026": "Обновлено 14 декабря 2026 года"
+  "Updated December 14, 2026": "Обновлено 14 декабря 2026 года",
+  "For a new carton, send the product dimensions, carton style, estimated quantity and packing method so we can scope the production dieline before you lay out artwork.": "Для новой коробки сообщите размеры изделия, тип коробки, предполагаемый тираж и способ упаковки, чтобы мы могли определить требования к производственной развёртке до размещения макета.",
+  "Production dielines for folding cartons": "Производственные развёртки для складных коробок",
+  "Request a folding carton quote and dieline review": "Запросить расчёт стоимости складной коробки и проверку развёртки",
+  "Updated December 10, 2026": "Обновлено 10 декабря 2026 года"
 }

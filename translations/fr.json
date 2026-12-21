@@ -13913,5 +13913,9 @@
   "Holmen Invercote G lists 330 µm (0.330 mm).": "Holmen Invercote G affiche 330 µm (0,330 mm).",
   "MetsäBoard Classic FBB lists 475 µm (0.475 mm).": "MetsäBoard Classic FBB affiche 475 µm (0,475 mm).",
   "For a board substitution, ask for the exact grade, its nominal thickness and tolerance, and a sample on the planned crease and cutting tooling. Check closure and product fit with the loaded carton before approving the new board.": "Pour remplacer un carton, demandez la référence exacte, son épaisseur nominale et sa tolérance, ainsi qu’un échantillon réalisé avec les outils de rainage et de découpe prévus. Vérifiez la fermeture et le maintien du produit dans l’étui chargé avant de valider le nouveau carton.",
-  "Updated December 14, 2026": "Mis à jour le 14 décembre 2026"
+  "Updated December 14, 2026": "Mis à jour le 14 décembre 2026",
+  "For a new carton, send the product dimensions, carton style, estimated quantity and packing method so we can scope the production dieline before you lay out artwork.": "Pour un nouvel étui, transmettez les dimensions du produit, le type d’étui, la quantité estimée et le mode de conditionnement afin que nous puissions définir le tracé de découpe avant la mise en page du graphisme.",
+  "Production dielines for folding cartons": "Tracés de découpe pour étuis pliants",
+  "Request a folding carton quote and dieline review": "Demander un devis d’étui pliant et une vérification du tracé",
+  "Updated December 10, 2026": "Mis à jour le 10 décembre 2026"
 }
