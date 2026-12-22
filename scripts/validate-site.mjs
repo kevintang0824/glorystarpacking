@@ -90,7 +90,7 @@ const marketplaceProductSizes = "(max-width: 780px) calc((100vw - 42px) / 2), (m
 const responsiveCardSpecs = [
   {
     key: "product",
-    expectedUsageCount: 97,
+    expectedUsageCount: 103,
     sizes: "(max-width: 780px) calc(100vw - 28px), (max-width: 1040px) calc((100vw - 58px) / 2), 379px",
     blockPattern: /<div\b[^>]*class="[^"]*\bproduct-card__media\b[^"]*"[^>]*>[\s\S]*?<\/div>/gi,
   },
@@ -1441,8 +1441,8 @@ if (responsiveSrcsetUsageCount !== expectedResponsiveCardUsageCount) {
 if (responsiveCardStems.size !== 33) {
   errors.push(`HTML: expected responsive card srcsets to use 33 source images, found ${responsiveCardStems.size}`);
 }
-if (responsiveAvifCardUsageCount !== 60) {
-  errors.push(`HTML: expected 60 responsive AVIF card sources, found ${responsiveAvifCardUsageCount}`);
+if (responsiveAvifCardUsageCount !== 63) {
+  errors.push(`HTML: expected 63 responsive AVIF card sources, found ${responsiveAvifCardUsageCount}`);
 }
 if (responsiveBodyUsageCount !== 86) {
   errors.push(`HTML: expected 86 responsive AVIF split images, found ${responsiveBodyUsageCount}`);

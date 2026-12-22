@@ -112,6 +112,8 @@ const quoteFormPaths = new Set([
   "/collapsible-rigid-boxes.html",
   "/cosmetic-packaging-boxes.html",
   "/custom-boxes.html",
+  "/box-dimensions.html",
+  "/custom-gift-boxes.html",
   "/custom-clear-labels.html",
   "/custom-corrugated-shipping-boxes.html",
   "/custom-drawer-boxes.html",

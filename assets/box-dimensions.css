@@ -1,0 +1,7 @@
+#calculator .quote-grid { align-items: start; }
+#calculator .detail-card { min-width: 0; }
+#calculator .field { min-width: 0; }
+#calculator :is(input, select) { min-width: 0; font-size: 1rem; }
+#calculator svg { display:block; width:100%; max-width:28rem; margin:1.5rem auto; }
+#calculator output { display:block; padding:1rem; margin:1.5rem 0; background:var(--paper); line-height:1.75; white-space:pre-line; overflow-wrap:anywhere; font-variant-numeric:tabular-nums; }
+#calculator button:disabled { opacity:.6; cursor:not-allowed; }
