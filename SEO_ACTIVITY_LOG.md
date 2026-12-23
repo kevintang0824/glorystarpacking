@@ -877,6 +877,7 @@ Vercel 生产环境缺少完整的 Resend 邮件配置。需要在 Vercel 项目
 - 新增 `ramadan-2027-gift-box-order-timeline.html`：斋月 2027 预计 2027-02-08 开始、开斋节约 03-09/10（Khaleej Times 引 Astronomy Centre，以月相为准），紧接春节 02-06；按本厂交期（MOQ 1,000、打样 7 工作日、量产 25–35 工作日）倒排，文件需 11 月中旬定稿。已加入 Blog、RSS、Sitemap、llms.txt。
 - site.js：产品页原有 WhatsApp 预填保留；其余页面（首页、指南、博客）WhatsApp 链接自动附带页面名与“款式/尺寸/数量/目的国”模板。
 - validate-site（86 可索引页）、validate-languages（522 页）通过；Playwright 验证预填链接与手机端无溢出。
+- 上线：经 Codex 运行发布脚本，commit `dc1c2dda` 推送 GitHub main，Vercel 45 秒部署；生产审计全部通过（86 可索引 / 430 noindex），IndexNow 接受 2 URL；GSC 已为斋月新文章请求编入索引。
 
 
 ## 2026-10-29（续）· 公司事实来源与商业页 AI 可引用性

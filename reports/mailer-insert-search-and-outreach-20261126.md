@@ -21,12 +21,82 @@
 
 Packaging World 与 Packaging Digest 的已发邀约尚未在匹配的收件邮件中看到回复。Packaging of the World 的 GS-2295707 本地收件目录仍空，项目继续待核对照片和授权。
 
-[Global Packaging Network 官方目录](https://globalpackagingnetwork.com/packaging-directory/)适合作为下一个可推进候选。它面向采购人员展示供应商能力，已有目录追踪编号 OUT-007。候选资料以下列简介为准。公开网页是否保留官网链接、厦门供应商登记资格及费用，有待登记前确认。
+### Global Packaging Network · 暂缓（OUT-007）
 
-**供应商简介 · 待审**
+已按 2026-11-26 的官方公开说明核对：
 
-GloryStarPack develops custom paper packaging in Xiamen, China, including corrugated mailers, folding cartons, rigid boxes and fitted inserts. For kits with items of different sizes and weights, send an item layout, packed weights, outer-box dimensions and surfaces that should remain clear of contact. These details help define the support, removal sequence and fit checks needed for a physical sample.
+- 厦门供应商符合地域条件。GPN 接受各国包装供应商，提交后由平台审核。普通登记无需提交证明文件。若申请 Verified 徽章，另需提供平台接受的证明并通过审核。[官方 FAQ](https://globalpackagingnetwork.com/#faq)
+- 账号免费。印度以外的新供应商，目录订阅公开标价为 **US$5/年**，自动续费。无需另缴登记费或购买报价计算器。中国账户的实际扣款金额和支付方式尚未进入结算核验。[官方定价](https://globalpackagingnetwork.com/#pricing)
+- 公开资料页可免登录浏览，但隐藏供应商的官网字段。官网和联系人信息仅在登录后的应用内展示。此渠道适合评估目录曝光与采购询盘，公开 SEO 外链不计入。[公开资料说明](https://globalpackagingnetwork.com/#faq)
 
-Suggested website field: https://glorystarpacking.com/custom-packaging-inserts.html
+登记入口为 [GPN Web App](https://app.globalpackagingnetwork.com/) → Packaging Directory → My listing。[目录说明](https://globalpackagingnetwork.com/packaging-directory/)
 
-状态为资料已准备，尚未联系或登记。待实际公开页面可访问后再登记外链。
+| 拟填字段 | 登记资料 |
+| --- | --- |
+| Company legal name | Xiamen GloryStar Packaging Co., Ltd. |
+| Display name | GloryStarPack |
+| Supplier location | Xiamen, Fujian, China |
+| Products / capabilities | Printed corrugated mailer boxes, folding cartons, rigid gift boxes, fitted inserts, paper bags and product labels. Structural development, physical sampling and production checks. |
+| Materials | Paperboard and corrugated board. |
+| Applications | Ecommerce, retail and gifting. |
+| Website | https://glorystarpacking.com/（应用内字段） |
+| Business email | kevin@GloryStarPack.com（应用内字段） |
+
+**英文简介 · 待审**
+
+GloryStarPack is the trading name of Xiamen GloryStar Packaging Co., Ltd., a custom paper packaging supplier in Xiamen, Fujian, China. We develop printed corrugated mailer boxes, folding cartons, rigid gift boxes, fitted inserts, paper bags and labels for ecommerce, retail and gifting. We support structural development, physical sampling and production checks. For a quote, share your product dimensions and weight, quantity per design, artwork or reference images, and delivery country.
+
+公司名称、地点和业务邮箱依据[公司介绍](https://glorystarpacking.com/about.html)。若表单要求具体销售国家、认证或项目照片，待核实后填写。
+
+按用户决定暂缓付费登记。尚未登记、付费或提交。
+
+### PackWow · 暂缓（OUT-006）
+
+| 核对项 | 2026-11-26 核对结果 |
+| --- | --- |
+| 登记资格 | 登记表提供中国 +86 和 Boxes and Cartons 选项。目录已有长沙的 [DPAC / DONGEN](https://www.packwow.com/collections/dpac-dongen-flexible-packaging-china)。中国供应商可以申请，厦门公司的审核结果仍待平台决定。 |
+| 费用 | [官方登记页](https://www.packwow.com/pages/add-listing)注明基础资料免费、无需信用卡。官网链接是否另有付费方案、审核时限，公开页面未说明。 |
+| 公开官网链接 | Website Address 是必填项。[DPAC](https://www.packwow.com/collections/dpac-dongen-flexible-packaging-china)和 [Belmont Packaging](https://www.packwow.com/collections/belmont-packaging)的免登录详情页可浏览，均未找到通往供应商官网的链接。免费条目能否公开官网及链接属性待确认，暂不计入已核实外链。 |
+
+| 拟填字段 | 登记资料 |
+| --- | --- |
+| Company Name | Xiamen GloryStar Packaging Co., Ltd. |
+| Business category | Boxes and Cartons（单选） |
+| Website Address | https://glorystarpacking.com/ |
+| Company Email | kevin@GloryStarPack.com |
+| Phone | +86 195 7760 8248（官网业务联系电话） |
+| City / State | Xiamen / Fujian，China |
+| Address 1 / Zip | 英文街道地址及邮编待确认（必填）。Address 2 可选。 |
+| Contact First Name / Last Name | Kevin / 姓氏英文拼写待确认（必填） |
+| Logo | 可用公司标识 `assets/logo-512.png` |
+| Year Founded / Certifications | 可选，待有可核对资料再填。 |
+
+**Business Info · 英文待审（表单上限 300 词）**
+
+Xiamen GloryStar Packaging Co., Ltd. (GloryStarPack) supplies custom paper packaging from Xiamen, China. We develop printed corrugated mailer boxes, folding cartons, rigid gift boxes and fitted inserts for ecommerce, retail and gifting. We support structural development and physical sampling so buyers can check product fit and presentation before approving production.
+
+公司资料依据[官网公司介绍](https://glorystarpacking.com/about.html)。按用户决定暂缓。表单尚未填写，未上传文件、勾选条款或提交。
+
+### packfinder · 免费登记预览（OUT-010）
+
+- [官方登记流程](https://www.pack-finder.de/en/register)第二步的 Free 方案说明将官网、名称、地址、标识和最多 3 个分类列为包含项，已在[公开托管的英文登记页](https://pack-finder-production.up.railway.app/en/register)核对方案卡文案。基础档为 €0，登记时应选 Free。[官方定价](https://www.pack-finder.de/en/pricing)
+- [东莞 Xinmei 的公开条目](https://www.pack-finder.de/en/suppliers/dongguan-xinmei-paper-products-co-ltd)表明目录已有中国纸包装供应商。该条目的[公开托管页面](https://pack-finder-production.up.railway.app/en/suppliers/dongguan-xinmei-paper-products-co-ltd)无需登录，`Visit website` 是直接指向 `https://xinmeipapercups.com/` 的 HTML 链接，样本的 `rel` 为 `noopener noreferrer`。现有样本的具体套餐未公开。GloryStarPack 自己的条目和链接属性待实际发布后核验。
+
+| 拟填字段 | 登记资料 |
+| --- | --- |
+| Plan | Free（€0） |
+| Company Name | Xiamen GloryStar Packaging Co., Ltd. |
+| Website | https://glorystarpacking.com/ |
+| Account contact | Kevin · kevin@GloryStarPack.com · +86 195 7760 8248。初始表单将账户联系人资料说明为私有。 |
+| Public business location | Xiamen, Fujian, China。具体英文街道地址和邮编待确认。 |
+| Main category | Packaging & Containers |
+| Material | Paper & Cardboard |
+| Industry | E-Commerce & Mail Order |
+| Portfolio tags | custom paper packaging, corrugated mailer boxes, folding cartons, rigid gift boxes, packaging inserts |
+| Logo | 公司标识 `assets/logo-512.png` |
+
+公司资料依据[官网公司介绍](https://glorystarpacking.com/about.html)。免费档支持最多 10 个标签，预览列出与公司产品直接相关的 5 个。官网随公开公司资料配置。未建立账户、填写线上表单或提交。
+
+### 有公开官网入口的备选
+
+- **Packaging Suppliers Global** 的[青岛 AOPACK 条目](https://packagingsuppliersglobal.com/supplier/aopack-automatic-box-making-machine)已实测。访客无需登录，Visit Supplier Website 直接链向供应商官网，样本链接带 `rel="nofollow"`。[添加公司入口](https://packagingsuppliersglobal.com/add-company)为商务询价表，公开入口未给基础条目价格或免费链接承诺，费用待确认。
