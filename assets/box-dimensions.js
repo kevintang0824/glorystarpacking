@@ -17,7 +17,7 @@
       values.every(value => value > 0 && Number.isFinite(value));
     transfer.disabled = !valid;
     if (!valid) {
-      result.textContent = 'Enter three positive measurements up to 10,000 in the selected unit.';
+      result.textContent = 'Enter three measurements from 0.001 to 10,000 in the selected unit.';
       return '';
     }
     const mm = values.map(value => value * scale[unit.value]);
@@ -40,6 +40,7 @@
     }
     target.value = summary;
     lastTransfer = summary;
+    tool.dispatchEvent(new Event("dimensions-applied"));
     target.dispatchEvent(new Event('input', { bubbles: true }));
     target.focus();
     target.scrollIntoView({ block: 'center' });
